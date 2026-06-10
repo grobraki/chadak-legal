@@ -1,373 +1,297 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Help Center - Chadak</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background-color: #000000;
-            color: #ffffff;
-            line-height: 1.6;
-            padding: 20px;
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        
-        .header {
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom: 1px solid #333;
-            margin-bottom: 40px;
-        }
-        
-        .header h1 {
-            font-size: 36px;
-            font-weight: 700;
-            margin-bottom: 10px;
-            color: #728a5b;
-        }
-        
-        .header p {
-            font-size: 18px;
-            color: #999;
-        }
-        
-        .section {
-            margin-bottom: 50px;
-        }
-        
-        .section h2 {
-            font-size: 28px;
-            font-weight: 600;
-            margin-bottom: 20px;
-            color: #728a5b;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #333;
-        }
-        
-        .section h3 {
-            font-size: 20px;
-            font-weight: 600;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            color: #fff;
-        }
-        
-        .section p {
-            margin-bottom: 15px;
-            color: #ccc;
-            font-size: 16px;
-        }
-        
-        .section ul {
-            margin-left: 30px;
-            margin-bottom: 20px;
-        }
-        
-        .section li {
-            margin-bottom: 10px;
-            color: #ccc;
-            font-size: 16px;
-        }
-        
-        .faq-item {
-            margin-bottom: 25px;
-            padding: 20px;
-            background-color: #111;
-            border-radius: 8px;
-            border-left: 3px solid #728a5b;
-        }
-        
-        .faq-item h4 {
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 10px;
-            color: #fff;
-        }
-        
-        .faq-item p {
-            color: #ccc;
-            font-size: 16px;
-        }
-        
-        .contact {
-            background-color: #111;
-            padding: 30px;
-            border-radius: 8px;
-            text-align: center;
-            margin-top: 50px;
-        }
-        
-        .contact h3 {
-            color: #728a5b;
-            margin-bottom: 15px;
-        }
-        
-        .contact p {
-            color: #ccc;
-            font-size: 16px;
-        }
-        
-        @media (max-width: 600px) {
-            body {
-                padding: 15px;
-            }
-            
-            .header h1 {
-                font-size: 28px;
-            }
-            
-            .section h2 {
-                font-size: 24px;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    padding: 24px 18px 72px;
+    line-height: 1.65;
+    font-size: 15px;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 6px; }
+  .meta { font-size: 13px; color: rgba(255,255,255,0.42); margin-bottom: 32px; }
+  h2 { font-size: 17px; font-weight: 600; letter-spacing: -0.2px; margin: 34px 0 10px; color: #fff; }
+  h3 { font-size: 14px; font-weight: 600; margin: 18px 0 6px; color: rgba(255,255,255,0.8); text-transform: uppercase; letter-spacing: 0.4px; }
+  p { margin-bottom: 12px; color: rgba(255,255,255,0.88); }
+  ul, ol { margin: 0 0 14px; padding-left: 20px; }
+  li { margin-bottom: 8px; color: rgba(255,255,255,0.88); }
+  a { color: #728a5b; text-decoration: none; }
+  strong { color: #fff; font-weight: 600; }
+  .divider { height: 1px; background: rgba(255,255,255,0.07); margin: 32px 0; }
+  .tip { background: rgba(114,138,91,0.12); border-left: 3px solid #728a5b; padding: 12px 14px; border-radius: 4px; margin-bottom: 14px; font-size: 14px; color: rgba(255,255,255,0.8); }
+  .nav-links { display: flex; gap: 20px; margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.07); }
+  .nav-links a { font-size: 14px; }
+  .dim { font-size: 13px; color: rgba(255,255,255,0.42); }
+  .step { display: flex; gap: 12px; margin-bottom: 12px; }
+  .step-num { font-size: 13px; font-weight: 600; color: #728a5b; min-width: 20px; margin-top: 1px; }
+  .step-text { color: rgba(255,255,255,0.88); font-size: 15px; }
+</style>
 </head>
 <body>
-    <div class="header">
-        <h1>Chadak Help Center</h1>
-        <p>Everything you need to know about using Chadak</p>
-    </div>
 
-    <div class="section">
-        <h2>Getting Started</h2>
-        
-        <h3>What is Chadak?</h3>
-        <p>Chadak is a voice-first social media platform where you share voice notes (called "Chads") instead of text posts. Think of it as Twitter, but for your voice.</p>
-        
-        <h3>Creating Your First Chad</h3>
-        <ul>
-            <li>Tap the microphone button at the bottom of your screen</li>
-            <li>Hold the record button and speak your message</li>
-            <li>Release to stop recording</li>
-            <li>Preview your recording before posting</li>
-            <li>Tap "Post Chadak" to share with your followers</li>
-        </ul>
-        
-        <h3>Recording Tips</h3>
-        <ul>
-            <li>Find a quiet place to record</li>
-            <li>Speak clearly and at a normal pace</li>
-            <li>Keep recordings under 30 seconds for best engagement</li>
-            <li>You can delete and re-record before posting</li>
-        </ul>
-    </div>
+<h1>Help Center</h1>
+<p class="meta">Everything you need to know about using Chadak.</p>
 
-    <div class="section">
-        <h2>Using the Feed</h2>
-        
-        <h3>Playing Chads</h3>
-        <ul>
-            <li>Tap the play button on any Chad to listen</li>
-            <li>Tap anywhere on the waveform to jump to that position</li>
-            <li>The waveform lights up as the audio plays</li>
-            <li>Only one Chad plays at a time</li>
-        </ul>
-        
-        <h3>Interacting with Chads</h3>
-        <ul>
-            <li><strong>Like:</strong> Tap the heart icon to like a Chad</li>
-            <li><strong>Comment:</strong> Tap the comment icon to reply with your own voice</li>
-            <li><strong>Repost:</strong> Tap the repost icon to share a Chad with your followers</li>
-            <li><strong>Share:</strong> Tap the share icon to share outside the app</li>
-            <li><strong>Bookmark:</strong> Tap the bookmark icon to save for later</li>
-        </ul>
-        
-        <h3>Feed Tabs</h3>
-        <ul>
-            <li><strong>For You:</strong> Discover new Chads from users you don't follow</li>
-            <li><strong>Following:</strong> See Chads from users you follow</li>
-        </ul>
-    </div>
+<p>Chadak is a voice-first social app. You record and share short voice posts called <strong>chads</strong>, listen to people you follow, and have real-time voice conversations over DMs. This guide covers how everything works.</p>
 
-    <div class="section">
-        <h2>Search & Discovery</h2>
-        
-        <h3>Searching for People</h3>
-        <ul>
-            <li>Tap the search icon in the bottom navigation</li>
-            <li>Type a username or name to find users</li>
-            <li>Tap on a user to view their profile</li>
-        </ul>
-        
-        <h3>Voice Search</h3>
-        <ul>
-            <li>Tap the microphone icon in the search bar</li>
-            <li>Describe what you're looking for</li>
-            <li>Voice search finds Chads by their content</li>
-            <li>Only Chads with transcriptions can be found (newer posts)</li>
-        </ul>
-        
-        <h3>Trending Topics</h3>
-        <p>See what's trending on Chadak. Topics appear when mentioned 10+ times in Chads.</p>
-    </div>
+<div class="divider"></div>
 
-    <div class="section">
-        <h2>Profiles & Following</h2>
-        
-        <h3>Viewing Profiles</h3>
-        <ul>
-            <li>Tap any user's avatar or username to see their profile</li>
-            <li>View their bio, follower count, and all their Chads</li>
-            <li>Scroll to see their complete post history</li>
-        </ul>
-        
-        <h3>Following Users</h3>
-        <ul>
-            <li>Tap "Follow" on any profile to follow them</li>
-            <li>Their Chads will appear in your Following feed</li>
-            <li>You can unfollow at any time</li>
-        </ul>
-        
-        <h3>Editing Your Profile</h3>
-        <ul>
-            <li>Go to your profile and tap "Edit Profile"</li>
-            <li>Update your name, username, and bio</li>
-            <li>Change your profile picture and banner</li>
-            <li>Changes save automatically</li>
-        </ul>
-    </div>
+<h2>Getting Started</h2>
 
-    <div class="section">
-        <h2>Messages</h2>
-        
-        <h3>Sending Voice Messages</h3>
-        <ul>
-            <li>Tap the messages icon in the bottom navigation</li>
-            <li>Start a conversation with any user</li>
-            <li>Hold the microphone button to record a voice message</li>
-            <li>Release to send</li>
-        </ul>
-        
-        <h3>Group Messages</h3>
-        <ul>
-            <li>Create groups to chat with multiple people</li>
-            <li>Add or remove members anytime</li>
-            <li>All group members can send voice messages</li>
-        </ul>
-    </div>
+<h3>Creating Your Account</h3>
+<p>You can sign up with your email, phone number, Apple ID (Sign in with Apple), or Google account. After signing in, set up your profile: pick a username, upload a profile photo, and write a bio. Your username is unique to you across the app.</p>
 
-    <div class="section">
-        <h2>Bookmarks & Collections</h2>
-        
-        <h3>Saving Chads</h3>
-        <ul>
-            <li>Tap the bookmark icon on any Chad to save it</li>
-            <li>Access all bookmarked Chads from Settings → Bookmarks</li>
-            <li>Tap the bookmark icon again to remove</li>
-        </ul>
-    </div>
+<h3>Your Profile</h3>
+<p>Your profile shows your bio, profile photo, chad count, follower count, and following count. Tap your avatar in the bottom navigation to open your profile. From there you can edit your display name, username, bio, and profile photo by tapping Edit Profile.</p>
 
-    <div class="section">
-        <h2>Settings & Privacy</h2>
-        
-        <h3>Privacy Settings</h3>
-        <ul>
-            <li>Control who can see your Chads</li>
-            <li>Manage who can message you</li>
-            <li>Block users if needed</li>
-        </ul>
-        
-        <h3>Notifications</h3>
-        <ul>
-            <li>Customize push notification preferences</li>
-            <li>Get notified when someone likes, comments, or reposts your Chads</li>
-            <li>Control notification sounds and vibrations</li>
-        </ul>
-        
-        <h3>Not Interested</h3>
-        <ul>
-            <li>Mark Chads as "Not Interested" to hide them</li>
-            <li>View and undo hidden Chads from Settings → Not Interested</li>
-            <li>This helps improve your feed recommendations</li>
-        </ul>
-        
-        <h3>Appearance</h3>
-        <ul>
-            <li>Switch between Light and Dark mode</li>
-            <li>Dark mode is optimized for OLED displays</li>
-        </ul>
-    </div>
+<h3>Following People</h3>
+<p>Tap any username or profile photo to open their profile. Tap <strong>Follow</strong> to follow them. If their account is private, your follow request goes to them for approval, and you will not hear their chads until they accept. If their account is public, following is instant and their chads start appearing in your Home feed.</p>
 
-    <div class="section">
-        <h2>Frequently Asked Questions</h2>
-        
-        <div class="faq-item">
-            <h4>How long can my Chads be?</h4>
-            <p>Chads can be up to 30 seconds long. This keeps the platform fast-paced and engaging.</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>Can I edit or delete my Chads after posting?</h4>
-            <p>You can delete your Chads at any time, but editing is not currently available. Make sure you're happy with your recording before posting!</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>Why can't I find some Chads with voice search?</h4>
-            <p>Voice search only works for Chads that have been transcribed. Older Chads posted before transcription was added won't appear in voice search results.</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>How do I report inappropriate content?</h4>
-            <p>You can report Chads or users by tapping the three dots menu. Our team reviews all reports promptly.</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>Can I download Chads?</h4>
-            <p>Currently, Chads can only be played within the app. Download functionality may be added in future updates.</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>How do I change my username?</h4>
-            <p>Go to your profile → Edit Profile. You can change your username, but it must be unique and available.</p>
-        </div>
-        
-        <div class="faq-item">
-            <h4>What happens if I delete my account?</h4>
-            <p>Deleting your account permanently removes all your Chads, messages, and data. This action cannot be undone.</p>
-        </div>
-    </div>
+<div class="divider"></div>
 
-    <div class="section">
-        <h2>Troubleshooting</h2>
-        
-        <h3>Audio Not Playing</h3>
-        <ul>
-            <li>Check your device volume</li>
-            <li>Make sure your device isn't on silent mode</li>
-            <li>Try closing and reopening the app</li>
-            <li>Check your internet connection</li>
-        </ul>
-        
-        <h3>Recording Issues</h3>
-        <ul>
-            <li>Grant microphone permissions in your device settings</li>
-            <li>Make sure no other apps are using the microphone</li>
-            <li>Try recording in a quieter environment</li>
-            <li>Restart the app if problems persist</li>
-        </ul>
-        
-        <h3>App Crashes</h3>
-        <ul>
-            <li>Update to the latest version of Chadak</li>
-            <li>Restart your device</li>
-            <li>Clear the app cache (Settings → Storage)</li>
-            <li>Reinstall the app if issues continue</li>
-        </ul>
-    </div>
+<h2>Chads: Voice Posts</h2>
 
-    <div class="contact">
-        <h3>Need More Help?</h3>
-        <p>If you can't find what you're looking for, please contact our support team at <strong>support@chadak.app</strong></p>
-        <p style="margin-top: 15px; font-size: 14px; color: #666;">© 2026 Chadak. All rights reserved.</p>
-    </div>
+<h3>What Is a Chad?</h3>
+<p>A chad is a voice recording you post publicly (or to your followers, if your account is private). Think of it like a tweet, but entirely in your voice. Chads appear in your followers' feeds and can also surface in the Home feed of people who don't follow you yet, if our algorithm thinks they'd enjoy it.</p>
+
+<h3>Recording a Chad</h3>
+<div class="step"><span class="step-num">1</span><span class="step-text">Tap the microphone button at the bottom of the screen (the compose button).</span></div>
+<div class="step"><span class="step-num">2</span><span class="step-text">The recording sheet opens. Press and hold the record button to record, or tap it once to start a hands-free recording.</span></div>
+<div class="step"><span class="step-num">3</span><span class="step-text">Add hashtags by tapping the # field. Hashtags help other users discover your chad through the algorithm.</span></div>
+<div class="step"><span class="step-num">4</span><span class="step-text">Tap Chad to publish it. It immediately appears in your profile and in your followers' feeds.</span></div>
+
+<div class="tip">Keep it natural. The best chads sound like something you would say out loud. No editing, no scripts. Just your voice.</div>
+
+<h3>Deleting a Chad</h3>
+<p>On your profile or in the feed, press and hold on your chad (or tap the three-dot menu that appears) and select Delete. Deleted chads are removed from the feed and from storage. This cannot be undone.</p>
+
+<h3>Hashtags and Topics</h3>
+<p>Adding hashtags when you record helps the algorithm route your chad to people interested in those topics. You can add multiple hashtags. Hashtags you use also influence your own Home feed based on what you engage with most.</p>
+
+<h3>Liking and Commenting</h3>
+<p>Tap the heart icon to like a chad. Tap the speech bubble icon to comment. You can post a voice comment (tap to record) or a text comment. Comments appear as a thread below the original chad on its detail page, and you can reply directly to another person's comment to keep the thread going. The creator gets a notification when you like or comment (these show up as "Comments" in Settings → Push Notifications).</p>
+
+<h3>Rechad and Quote</h3>
+<p>Tap the rechad icon (the looping-arrows icon) on any chad to open the rechad menu:</p>
+<ul>
+  <li><strong>Rechad</strong>: reposts the chad to your own profile and your followers' feeds, crediting the original creator. Tap it again to undo (Un-rechad).</li>
+  <li><strong>Quote</strong>: opens the recorder so you can attach your own voice take on top of the original chad. Your quote and the original both stay playable together.</li>
+</ul>
+<p>Rechads and quotes link back to the original audio rather than copying it. If the original is deleted, the rechad/quote will show that the source chad is no longer available. The original creator is notified when you rechad or quote their chad.</p>
+
+<h3>Sharing a Chad</h3>
+<p>Tap the share icon to share a chad. You can share it directly into a DM conversation inside Chadak, or share a link using iOS share sheet if sharing to other apps is supported.</p>
+
+<div class="divider"></div>
+
+<h2>Your Feed</h2>
+
+<h3>The Home Feed</h3>
+<p>The Home tab is your main feed. It mixes chads from people you follow with chads our algorithm thinks you'll enjoy, all in one scrolling feed, with no separate "Following" or "For You" tab to switch between. The algorithm learns what you like over time. Signals that influence what you see:</p>
+<ul>
+  <li><strong>Listen time</strong>: how much of a chad you actually listen to. Finishing a chad signals real interest.</li>
+  <li><strong>Likes and comments</strong>: engaging with a chad boosts similar content in your feed.</li>
+  <li><strong>Not Interested</strong>: marking content as Not Interested removes similar content and lowers that creator in your feed.</li>
+  <li><strong>Who you follow</strong>: chads from people you follow get a boost in your feed.</li>
+  <li><strong>Topics (hashtags)</strong>: the more you engage with a hashtag, the more that topic appears.</li>
+</ul>
+
+<p>Your feed gets more accurate the more you use the app. Give it a few sessions to learn your taste.</p>
+
+<h3>Not Interested</h3>
+<p>On any chad in the feed, press and hold (or tap the three-dot menu) and select <strong>Not Interested</strong>. The chad disappears immediately and the algorithm learns to show you less of that creator and topic. Your Not Interested history is in Settings → Not Interested, where you can review or clear it.</p>
+
+<h3>Bookmarks</h3>
+<p>Tap the bookmark icon on any chad to save it. Bookmarks are private. Only you can see them. Find your saved chads in Settings → Bookmarks. There is no limit on how many you can save.</p>
+
+<h3>Search</h3>
+<p>Tap the Search tab (magnifying glass icon in the bottom navigation) to find chads and people. You can type to search, or tap the microphone icon on the right side of the search bar to search by speaking. Your phone converts your voice to text on-device to run the search. Switch between Chads and Profiles results using the segmented control at the top.</p>
+
+<div class="divider"></div>
+
+<h2>Voice Stories</h2>
+
+<h3>What Are Stories?</h3>
+<p>Voice stories are short voice recordings that disappear after 24 hours. They appear in the Stories bar at the top of your feed, below the Chadak header. Stories are a more casual format than chads. They are great for quick updates, reactions, or things you want people to hear right now but do not need to stay on your profile forever.</p>
+
+<h3>Posting a Story</h3>
+<p>Tap your avatar in the Stories bar (it will have a + indicator) to open the story recorder. Record your voice, then tap Chad Story. It goes live immediately and disappears after 24 hours.</p>
+
+<h3>Who Can See Your Stories</h3>
+<p>If your account is <strong>public</strong>, all Chadak users can see your stories. If your account is <strong>private</strong>, only your approved followers can see them.</p>
+
+<h3>Viewing Others' Stories</h3>
+<p>Tap any avatar in the Stories bar to listen. A colored ring around the avatar means they have a new story you have not heard yet. A dimmer ring means you have already listened to it.</p>
+
+<h3>After 24 Hours</h3>
+<p>Once a story expires, it is no longer visible to anyone. You cannot retrieve an expired story. Chad thoughtfully.</p>
+
+<div class="divider"></div>
+
+<h2>Messages (DMs)</h2>
+
+<h3>Starting a Conversation</h3>
+<p>Go to the Messages tab (chat bubble icon in the bottom navigation). Tap the compose icon in the top right to start a new conversation. Search for users by name or username. You can add multiple people to create a group conversation.</p>
+
+<h3>Sending a Voice Message</h3>
+<p>Inside a conversation, tap and hold the microphone button at the bottom right to record a voice message. Release to send. The other person sees the message arrive in real time.</p>
+
+<h3>"Once" Voice Messages: Encrypted (End-to-End)</h3>
+<p>When recording a voice message, you can choose <strong>Once</strong> instead of sending it as a regular message. A "Once" voice message can only be played a single time by the recipient. After that single playback, it locks and cannot be replayed by anyone, including you.</p>
+<p><strong>Once messages are Encrypted (end-to-end):</strong> your device encrypts the audio before it ever leaves your phone, using a key that only your device and the recipient's device can produce. Chadak's servers only ever see and store the encrypted result; we cannot listen to it, transcribe it, or recover it. The recipient's device downloads the encrypted audio, decrypts it privately for that one playback, and immediately deletes the decrypted copy afterward.</p>
+<p><strong>Regular voice messages (sent without Once) are Unencrypted</strong> and are stored like any other voice content on Chadak (the same as chads and stories), so choose Once whenever you want a message to be private and end-to-end encrypted.</p>
+
+<h3>Sharing a Chad in a DM</h3>
+<p>From the feed, tap the share icon on any chad and select a conversation to share it into. It appears in the conversation as a playable chad card.</p>
+
+<h3>Group Conversations</h3>
+<p>Group DMs work the same as one-on-one DMs. All participants see every message. You can have multiple participants in a group. The conversation has a name based on the members' usernames by default.</p>
+
+<h3>Recording Indicator</h3>
+<p>When someone is recording a voice message to you in a live conversation, you see a small <strong>Recording...</strong> indicator with animated dots at the bottom of the chat. This disappears as soon as they stop recording. It is real-time and temporary.</p>
+
+<h3>Read Receipts</h3>
+<p>In one-on-one DMs, after your message is seen by the other person, the conversation list shows <strong>seen X ago</strong> or <strong>seen Monday</strong> instead of the sent time. Before they see it, it shows <strong>sent X ago</strong>. In group DMs, you can see small profile photo circles of the people who have seen your last message. Tap those avatars to see the full list of who has seen it.</p>
+
+<h3>Messaging Privacy</h3>
+<p>By default, anyone on Chadak can message you. You can restrict this in <strong>Settings → Privacy → Messaging</strong>. Options are: everyone, followers only, or nobody.</p>
+
+<div class="divider"></div>
+
+<h2>Notifications</h2>
+
+<h3>Types of Notifications</h3>
+<p>Chadak can send you push notifications for:</p>
+<ul>
+  <li><strong>Likes</strong>: when someone likes your chad.</li>
+  <li><strong>Comments</strong>: when someone comments on or replies to your chad.</li>
+  <li><strong>New followers</strong>: when someone follows you (or sends a follow request if your account is private).</li>
+  <li><strong>Mentions</strong>: when someone mentions your username in a comment.</li>
+  <li><strong>Rechads</strong>: when someone reposts your chad.</li>
+  <li><strong>Quotes</strong>: when someone quotes your chad with their own voice take.</li>
+  <li><strong>Direct Messages</strong>: when you receive a new voice message or someone shares a chad in a DM.</li>
+  <li><strong>Daily Hot Topic</strong>: an occasional digest highlighting a trending topic on Chadak.</li>
+</ul>
+
+<h3>Managing Notifications</h3>
+<p>Go to <strong>Settings → Push Notifications</strong> to turn each type on or off individually, or use the master <strong>Allow Notifications</strong> switch at the top to turn everything on or off at once. You can also manage notification permissions for the Chadak app in your iPhone's Settings → Notifications → Chadak.</p>
+
+<div class="divider"></div>
+
+<h2>Privacy and Safety</h2>
+
+<h3>Public vs Private Account</h3>
+<p>By default, your account is public: anyone can follow you and hear your chads without your approval. You can switch to a <strong>private account</strong> in Settings → Privacy. With a private account:</p>
+<ul>
+  <li>New followers must send a request. You approve or deny them under Settings → Follow Requests.</li>
+  <li>Only your approved followers can hear your chads and stories.</li>
+  <li>Your chads will not surface in the Home feed of people who do not follow you.</li>
+</ul>
+
+<h3>Blocking a User</h3>
+<p>Open the user's profile. Tap the three-dot menu in the top right and select <strong>Block</strong>. When you block someone:</p>
+<ul>
+  <li>They are removed from your followers and you are removed from theirs.</li>
+  <li>They cannot see your chads, stories, or profile.</li>
+  <li>They cannot send you messages.</li>
+  <li>You will not see their content either.</li>
+</ul>
+<p>Manage your blocked list in Settings → Blocked Users. You can unblock at any time.</p>
+
+<h3>Reporting Content</h3>
+<p>If you see a chad, story, message, or profile that violates our <a href="legal://terms">Terms of Service</a>, report it. Press and hold on a chad to see the report option, or tap the three-dot menu on a profile. Reports are reviewed by the Chadak team. For serious violations, we act quickly.</p>
+
+<h3>Like Count Visibility</h3>
+<p>In Settings → Privacy, the <strong>Show likes count</strong> toggle controls whether other people can see how many likes your chads have. Turn it off to hide your like counts from everyone but you.</p>
+
+<h3>Seeing Your Contacts on Chadak</h3>
+<p>If you allow contacts access (either during sign up or later in Settings → Permissions → Contacts), Chadak can show you which of your phone contacts are already on the app, so you can follow people you know. Chadak never uploads your contact list. Your phone numbers are matched using a private, one-way comparison, and we only learn which of your contacts (if any) already have an account. You can turn this on or off at any time in Settings → Permissions → Contacts, or in your iPhone's Settings → Privacy & Security → Contacts.</p>
+
+<div class="divider"></div>
+
+<h2>Blue Check</h2>
+
+<h3>What Is Blue Check?</h3>
+<p>Blue Check is Chadak's verified status: a blue checkmark that appears next to your name on your profile and on every chad you post. It signals that your account has been verified through a paid subscription and helps others find and trust your content.</p>
+
+<h3>How to Get Blue Check</h3>
+<div class="step"><span class="step-num">1</span><span class="step-text">Go to Settings (tap your avatar, then tap Settings).</span></div>
+<div class="step"><span class="step-num">2</span><span class="step-text">Tap Blue Check.</span></div>
+<div class="step"><span class="step-num">3</span><span class="step-text">Tap Subscribe and complete the purchase in the App Store.</span></div>
+<div class="step"><span class="step-num">4</span><span class="step-text">Blue Check is active immediately after purchase.</span></div>
+
+<h3>Managing Your Subscription</h3>
+<p>The subscription auto-renews monthly. To cancel, go to your iPhone's <strong>Settings → [Your Name] → Subscriptions</strong> and cancel the Chadak Blue Check subscription before the renewal date. Chadak does not handle subscription billing directly; it is all through Apple.</p>
+
+<h3>Losing Blue Check</h3>
+<p>Blue Check is tied to your subscription. If you cancel, you lose the checkmark at the end of your billing period. Blue Check can also be revoked for Terms of Service violations, regardless of subscription status.</p>
+
+<div class="divider"></div>
+
+<h2>Settings and Account Management</h2>
+
+<h3>Editing Your Profile</h3>
+<p>Tap your avatar in the bottom navigation to open your profile. Tap Edit Profile to change your display name, username, bio, and profile photo. Username changes take effect immediately.</p>
+
+<h3>Theme</h3>
+<p>Chadak supports dark and light mode. Go to Settings → App → Theme to toggle between them. By default it follows your device's system theme.</p>
+
+<h3>Storage</h3>
+<p>Voice chads and stories are cached locally on your device as you listen to them, so they load faster when you replay. Over time this can use disk space. Go to <strong>Settings → Storage</strong> to see how much space the cache is using and to clear it. Clearing the cache does not delete any content from the server. It just removes the local copy. Files are re-downloaded the next time you play them.</p>
+
+<h3>Follow Requests</h3>
+<p>If your account is private, new follower requests appear in Settings → Follow Requests. You can approve or deny each request. Denied users can send another request later.</p>
+
+<h3>Deleting Your Account</h3>
+<p>Account deletion is permanent. To delete your account, scroll to the bottom of Settings and tap <strong>Delete Account</strong>. You will be asked to confirm. Deletion removes your profile, chads, followers, and personal data from our systems. This process may take a short time to propagate fully. Data we are required to retain by law may be kept for the legally required period.</p>
+
+<div class="divider"></div>
+
+<h2>Troubleshooting</h2>
+
+<h3>Audio is not playing</h3>
+<p>Make sure your phone is not on silent mode. Check that Chadak has microphone and audio permissions in iPhone Settings → Privacy → Microphone. If a specific chad fails to load, it may have been deleted by the creator or there may be a temporary network issue. Try again in a moment.</p>
+
+<h3>Recording fails or cuts out</h3>
+<p>Check that Chadak has microphone access in your iPhone settings (Settings → Privacy &amp; Security → Microphone → Chadak must be enabled). Recording also requires a stable internet connection to upload the audio file after you finish recording.</p>
+
+<h3>Notifications not arriving</h3>
+<p>Check two things: (1) In-app: Settings → Push Notifications. Make sure the type you want is enabled. (2) System level: iPhone Settings → Notifications → Chadak. Make sure Allow Notifications is on and that the alert style is set to something visible.</p>
+
+<h3>Feed seems stuck or not refreshing</h3>
+<p>Pull down on the feed to trigger a manual refresh. If the issue persists, close and reopen the app. Feed personalization builds over time. If you are new, it may take a few sessions to feel relevant.</p>
+
+<h3>App is slow or crashing</h3>
+<p>Go to Settings → Storage and clear the cache. Close other apps running in the background. If the app crashes repeatedly, delete and reinstall it from the App Store. Your account and data are stored on our servers, so reinstalling is safe.</p>
+
+<div class="divider"></div>
+
+<h2>Contact Support</h2>
+
+<p>If you did not find an answer here, reach us at <strong>chadakhelp@gmail.com</strong>.</p>
+
+<p>When contacting us about a specific issue, include:</p>
+<ul>
+  <li>Your Chadak username.</li>
+  <li>The email address or phone number on your account.</li>
+  <li>A description of the issue and when it started.</li>
+  <li>Your iPhone model and iOS version (found in iPhone Settings → General → About).</li>
+</ul>
+
+<p class="dim">We respond to all messages but volume varies. Complex account issues may take a few business days to resolve.</p>
+
+<div class="nav-links">
+  <a href="legal://privacy">Privacy Policy</a>
+  <a href="legal://terms">Terms of Service</a>
+</div>
+
 </body>
 </html>
