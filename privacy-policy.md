@@ -1,3 +1,7 @@
+---
+title: Chadak Privacy Policy
+---
+
 # Chadak Privacy Policy
 
 **Effective date:** 2026-01-25
@@ -25,7 +29,7 @@ If you do not agree with this policy, please do not use Chadak.
 
 ### A) Account and profile information
 
-We may collect your email address (if you sign up with email), sign-in identifiers from Google Sign-In (if you use Google), your username and display name, your bio, and avatar/banner images (if you upload them). We also keep your user ID and account settings.
+We may collect your email address (if you sign up with email), your phone number (if you sign up or verify with a phone number), sign-in identifiers from Google Sign-In or Sign in with Apple (if you use them), your username and display name, your bio, and avatar/banner images (if you upload them). We also keep your user ID and account settings.
 
 ### B) Content you create
 
@@ -39,7 +43,11 @@ Transcriptions are created on your device using your phone's built-in speech rec
 
 We collect actions such as likes, follows, reposts, bookmarks, comments/replies, mutes/blocks, "not interested" actions, reports, and moderation outcomes.
 
-### E) Device and technical information
+### E) Contacts (optional)
+
+If you choose to allow access, we use your device contacts to help you find friends who already use Chadak and to improve people suggestions. Contact data is used for matching and is not shown publicly or sold. You can deny or revoke contacts permission at any time in your device settings, and the app continues to work without it.
+
+### F) Device and technical information
 
 We may collect push notification tokens (to send notifications), app diagnostics and crash reports, basic device/app information (such as OS version and app version), and limited usage analytics (events such as "created post" or "opened feed"), if enabled.
 
@@ -78,6 +86,10 @@ If we enable cross-app tracking for advertising, we may request permission on iO
 ### D) Third-party ad/measurement partners
 
 If ads are enabled in the future, we may share limited identifiers (such as device identifiers or ad identifiers) with ad/measurement partners to deliver and measure ads. We will update this policy when ads are introduced.
+
+## 8a) Purchases and subscriptions
+
+Chadak offers an optional auto-renewable subscription (Blue Check) purchased through Apple. Payment is handled entirely by Apple - we never see or store your payment card details. To activate your subscription we receive limited transaction information from Apple (such as a transaction identifier, product identifier, purchase status, and renewal status) and store it to grant and maintain your Blue Check badge. You can manage or cancel the subscription in your Apple Account settings.
 
 ## 9) Where we store data and who processes it
 
