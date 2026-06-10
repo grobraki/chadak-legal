@@ -8,21 +8,21 @@ title: Chadak Privacy Policy
 
 **Contact:** chadakhelp@gmail.com
 
-Chadak is a voice-first social app where people share short audio posts (Chads). This Privacy Policy explains what we collect, how we use it, and your choices.
+Chadak is a voice-first social app where people share short voice posts called chads. This Privacy Policy explains what we collect, how we use it, and your choices.
 
 If you do not agree with this policy, please do not use Chadak.
 
 ## 1) Key points
 
-- **Chadak is public by default.** Posts and voice comments are public inside the app.
+- **Chadak is public by default.** Chads, voice comments, and stories are public inside the app (stories disappear after 24 hours).
 - **Transcriptions are created on your device.** We store transcription text to enable search and discovery.
-- **Direct messages are not end-to-end encrypted.** DMs are stored on our servers (Firebase) and protected by access controls, but they are not encrypted so that only you and the recipient can decrypt them.
+- **Regular direct messages are not end-to-end encrypted**, but "listen once" voice messages are: they are encrypted on your device and we cannot listen to them.
 - **We do not show ads right now.** If we add ads later, we may use activity signals and transcription keywords, and (if enabled) tracking across other apps/websites for ad personalization and measurement.
 
 ## 2) Definitions
 
-- **Public content** means posts (Chads) and voice comments that other users can view in the app.
-- **Private content** means direct messages and private account data (such as your email).
+- **Public content** means chads, voice comments, and stories that other users can view in the app.
+- **Private content** means direct messages and private account data (such as your email or phone number).
 - **Transcription** means text generated from audio using speech recognition.
 
 ## 3) Information we collect
@@ -33,15 +33,15 @@ We may collect your email address (if you sign up with email), your phone number
 
 ### B) Content you create
 
-We collect the audio posts you create (Chads), voice comments and replies, direct messages (voice and/or text, if enabled), and reports you submit (including the report reason you choose).
+We collect the chads you create, voice comments and replies, voice stories (which expire 24 hours after posting), direct messages (voice and/or text), and reports you submit (including the report reason you choose).
 
 ### C) Transcriptions and search
 
-Transcriptions are created on your device using your phone's built-in speech recognition. We store the transcription text for posts/comments to make content searchable, improve discovery, including keyword matching, and support moderation and abuse prevention.
+Transcriptions are created on your device using your phone's built-in speech recognition. We store the transcription text for chads/comments to make content searchable, improve discovery, including keyword matching, and support moderation and abuse prevention.
 
 ### D) Activity and engagement
 
-We collect actions such as likes, follows, reposts, bookmarks, comments/replies, mutes/blocks, "not interested" actions, reports, and moderation outcomes.
+We collect actions such as likes, follows, rechads (reposts), bookmarks, comments/replies, mutes/blocks, "not interested" actions, reports, and moderation outcomes.
 
 ### E) Contacts (optional)
 
@@ -49,21 +49,25 @@ If you choose to allow access, we use your device contacts to help you find frie
 
 ### F) Device and technical information
 
-We may collect push notification tokens (to send notifications), app diagnostics and crash reports, basic device/app information (such as OS version and app version), and limited usage analytics (events such as "created post" or "opened feed"), if enabled.
+We may collect push notification tokens (to send notifications), app diagnostics and crash reports, basic device/app information (such as OS version and app version), and limited usage analytics (events such as "created chad" or "opened feed"), if enabled.
 
 ## 4) How we use information
 
-We use information to create and manage accounts, operate core features (posting, playback, feeds, comments, messaging), provide search and discovery (including using stored transcriptions), send notifications you choose to receive, prevent spam/fraud/abuse and enforce rules, and fix bugs and improve performance.
+We use information to create and manage accounts, operate core features (chadding, playback, feeds, stories, comments, messaging), provide search and discovery (including using stored transcriptions), send notifications you choose to receive, prevent spam/fraud/abuse and enforce rules, and fix bugs and improve performance.
 
 ## 5) Public content and sharing
 
-Chadak is public by default. Your posts and voice comments are public inside the app. Your profile (username, avatar, bio) may be visible to other users. Other users may share your content including by sending a link or reposting. Please avoid posting sensitive information you do not wish to make public.
+Chadak is public by default. Your chads, voice comments, and stories are public inside the app (a story disappears for other users 24 hours after you post it). Your profile (username, avatar, bio) may be visible to other users. Other users may share your content including by sending a link or rechadding it. Please avoid sharing sensitive information you do not wish to make public.
+
+If you switch to a private account, your chads and stories are visible only to followers you approve.
 
 ## 6) Direct messages (DMs)
 
 Direct messages are intended to be visible only to conversation participants.
 
-**Please note:** DMs are not end-to-end encrypted. This means DMs are stored on our servers (Firebase) and protected with access controls, but they are not encrypted in a way that only you and the recipient can decrypt. We may access DMs only when necessary for security, abuse investigations, legal compliance, or to operate the service.
+**Regular DMs are not end-to-end encrypted.** They are stored on our servers (Firebase) and protected with access controls, but they are not encrypted in a way that only you and the recipient can decrypt. We may access regular DMs only when necessary for security, abuse investigations, legal compliance, or to operate the service.
+
+**"Listen once" voice messages are end-to-end encrypted.** When you send a voice message in listen-once mode, the audio is encrypted on your device before it is uploaded, and only the conversation participants' devices hold the keys to decrypt it - we cannot listen to it. Each recipient can play a listen-once message one time, after which it locks for them.
 
 ## 7) Blocking and safety controls
 
@@ -77,7 +81,7 @@ We do not show ads right now.
 
 ### B) Future ads (planned)
 
-If we add ads later (after reaching 100K+ users), we may use information to personalize ads and measure performance. This may include your in-app activity (likes, follows, listens, and clicks) and transcription keywords from posts/comments including topics and interests inferred from the text.
+If we add ads later (after reaching 100K+ users), we may use information to personalize ads and measure performance. This may include your in-app activity (likes, follows, listens, and clicks) and transcription keywords from chads/comments including topics and interests inferred from the text.
 
 ### C) Tracking across other apps/websites (planned)
 
@@ -103,15 +107,15 @@ We do not "sell" personal data in the data-broker sense. If advertising is enabl
 
 ## 11) Data retention
 
-We keep data as long as needed to provide the service and for legitimate purposes (security, abuse prevention, legal compliance). Public posts and comments are stored until you delete them or delete your account, subject to the account deletion notes below. Some information may remain in backups/logs for a limited period.
+We keep data as long as needed to provide the service and for legitimate purposes (security, abuse prevention, legal compliance). Public chads and comments are stored until you delete them (stories stop being visible to others after 24 hours) or delete your account, subject to the account deletion notes below. Some information may remain in backups/logs for a limited period.
 
 ## 12) Account deletion
 
-You can delete your account inside the app (Settings → Delete Account). After deletion, your profile and posts disappear for normal users. We may keep limited data for a period of time for security and fraud prevention, legal compliance, and backups and system logs.
+You can delete your account inside the app (Settings → Delete Account). After deletion, your profile and chads disappear for normal users. We may keep limited data for a period of time for security and fraud prevention, legal compliance, and backups and system logs.
 
 ## 13) Your choices and controls
 
-You can update your profile in the app, control notifications in app settings and device settings, block users, delete your posts/comments (where the app provides this option), and delete your account (Settings → Delete Account). If ads/tracking are introduced later, we will provide relevant choices where required.
+You can update your profile in the app, control notifications in app settings and device settings, block users, delete your chads/comments (where the app provides this option), and delete your account (Settings → Delete Account). If ads/tracking are introduced later, we will provide relevant choices where required.
 
 ## 14) Security
 

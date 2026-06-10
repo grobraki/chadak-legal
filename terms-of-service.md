@@ -26,11 +26,11 @@ We may require you to verify your email or otherwise verify your account.
 
 ## 4) Public by default
 
-Chadak is designed as a public social platform. Chads (posts) and voice comments are public inside the app. Do not chad (post) content you do not want to be public.
+Chadak is designed as a public social platform. Chads (voice posts), voice comments, and stories are public inside the app (stories expire after 24 hours). Do not chad content you do not want to be public.
 
 ## 5) Direct messages
 
-Direct messages are intended for conversation participants, but they are NOT end to end encrypted. Messages are stored on our servers and protected by access controls.
+Direct messages are intended for conversation participants. Regular DMs are NOT end-to-end encrypted - they are stored on our servers and protected by access controls. "Listen once" voice messages are end-to-end encrypted on your device before upload, and each recipient can play them one time.
 
 ## 6) Your content and license to Chadak
 
