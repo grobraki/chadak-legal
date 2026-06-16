@@ -43,11 +43,7 @@ Transcriptions are created on your device using your phone's built-in speech rec
 
 We collect actions such as likes, follows, rechads (reposts), bookmarks, comments/replies, mutes/blocks, "not interested" actions, reports, and moderation outcomes.
 
-### E) Contacts (optional)
-
-If you choose to allow access, we use your device contacts to help you find friends who already use Chadak and to improve people suggestions. Contact data is used for matching and is not shown publicly or sold. You can deny or revoke contacts permission at any time in your device settings, and the app continues to work without it.
-
-### F) Device and technical information
+### E) Device and technical information
 
 We may collect push notification tokens (to send notifications), app diagnostics and crash reports, basic device/app information (such as OS version and app version), and limited usage analytics (events such as "created chad" or "opened feed"), if enabled.
 
