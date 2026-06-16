@@ -22,14 +22,14 @@ If you do not agree with this policy, please do not use Chadak.
 ## 2) Definitions
 
 - **Public content** means chads, voice comments, and stories that other users can view in the app.
-- **Private content** means direct messages and private account data (such as your email or phone number).
+- **Private content** means direct messages and private account data (such as your email).
 - **Transcription** means text generated from audio using speech recognition.
 
 ## 3) Information we collect
 
 ### A) Account and profile information
 
-We may collect your email address (if you sign up with email), your phone number (if you sign up or verify with a phone number), sign-in identifiers from Google Sign-In or Sign in with Apple (if you use them), your username and display name, your bio, and avatar/banner images (if you upload them). We also keep your user ID and account settings.
+We may collect your email address (if you sign up with email), sign-in identifiers from Google Sign-In or Sign in with Apple (if you use them), your username and display name, your bio, and avatar/banner images (if you upload them). We also keep your user ID and account settings.
 
 ### B) Content you create
 
@@ -90,10 +90,6 @@ If ads are enabled in the future, we may share limited identifiers (such as devi
 ## 8a) Purchases and subscriptions
 
 Chadak offers an optional auto-renewable subscription (Blue Check) purchased through Apple. Payment is handled entirely by Apple - we never see or store your payment card details. To activate your subscription we receive limited transaction information from Apple (such as a transaction identifier, product identifier, purchase status, and renewal status) and store it to grant and maintain your Blue Check badge. You can manage or cancel the subscription in your Apple Account settings.
-
-## 8b) Identity verification (Blue Check)
-
-To keep verified badges trustworthy, subscribing to Blue Check requires a one-time identity check. You choose one official document (passport, driver's license, or national ID) and upload a photo of it. We use it only to confirm you are a real person, and we **delete the document photo immediately after the review decision** - we keep only the outcome (approved or rejected) on your account. The document photo is never visible to other users and is never sold or shared.
 
 ## 9) Where we store data and who processes it
 
