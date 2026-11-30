@@ -87,9 +87,9 @@ If we enable cross-app tracking for advertising, we may request permission on iO
 
 If ads are enabled in the future, we may share limited identifiers (such as device identifiers or ad identifiers) with ad/measurement partners to deliver and measure ads. We will update this policy when ads are introduced.
 
-## 8a) Purchases and subscriptions
+## 8a) Purchases
 
-Chadak offers an optional auto-renewable subscription (Blue Check) purchased through Apple. Payment is handled entirely by Apple - we never see or store your payment card details. To activate your subscription we receive limited transaction information from Apple (such as a transaction identifier, product identifier, purchase status, and renewal status) and store it to grant and maintain your Blue Check badge. You can manage or cancel the subscription in your Apple Account settings.
+Chadak is free to use. The app has no subscriptions, in-app purchases or ads, and we do not collect payment information or government identity documents.
 
 ## 9) Where we store data and who processes it
 

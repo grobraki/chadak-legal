@@ -38,9 +38,9 @@ You own the content you create and upload (including audio and text). However, y
 
 You are responsible for ensuring you have the rights to upload your content. Do not upload content you do not own or have permission to use.
 
-## 6a) Subscriptions and billing
+## 6a) Price
 
-Chadak Blue Check is an optional auto-renewable monthly subscription purchased through your Apple Account. The price is shown in the app before purchase. Payment is charged to your Apple Account at confirmation of purchase. The subscription renews automatically each month unless you cancel at least 24 hours before the end of the current period. You can manage or cancel the subscription anytime in your Apple Account settings. Refunds are handled by Apple under Apple's terms.
+Chadak is free to use. There are no subscriptions or in-app purchases. If we ever introduce paid features, they will be offered only through Apple In-App Purchase, and we will update these Terms before they become available.
 
 ## 7) Prohibited use
 
